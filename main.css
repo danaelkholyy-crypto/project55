@@ -1,0 +1,1182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+body {
+    font-family: "IBM Plex Sans Arabic", sans-serif;
+    direction: rtl;
+    background-color: rgb(249, 250, 251);
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 24px;
+    min-height: 100vh;
+}
+
+.sidebar {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    gap: 30px;
+    background-color: white;
+    padding: 24px;
+    border: 1px solid rgb(233, 242, 255);
+    position: sticky;
+    top: 0px;
+    bottom: 0px;
+    height: calc(100vh - 40px);
+    overflow-y: auto;
+}
+
+.sidebar-logo {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    background-color: rgb(56, 68, 231);
+    border-radius: 12px;
+    color: white;
+    box-shadow: 3px 3px 3px rgb(233, 242, 255);
+}
+
+.logo-icon i {
+    color: white;
+    font-size: 18px;
+}
+
+.logo-text h1 {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 28px;
+    color: oklch(0.21 0.034 264.665);
+}
+
+.logo-text p {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    color: oklch(0.446 0.03 256.802);
+    margin-top: 2px;
+}
+
+.sidebar-nav {
+    display: grid;
+    grid-template-rows: repeat(5, auto);
+    gap: 6px;
+    align-content: start;
+}
+
+.nav-item {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    border-radius: 12px;
+    color: oklch(0.446 0.03 256.802);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    cursor: pointer;
+}
+
+.nav-icon {
+    font-size: 16px;
+    width: 20px;
+    text-align: center;
+    color: rgb(106, 114, 130);
+}
+
+.active {
+    background-color: rgb(239, 246, 255);
+    color: rgb(20, 71, 230);
+    border: 1px solid rgb(219, 234, 254);
+}
+
+.sidebar-quick-actions {
+    display: grid;
+    grid-template-rows: auto auto auto auto auto;
+    gap: 10px;
+    align-self: end;
+}
+
+.sidebar-quick-actions h2 {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    color: oklch(0.373 0.034 259.733);
+    margin-bottom: 10px;
+}
+
+.quick-text {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 21px;
+    color: rgb(39, 48, 63);
+}
+
+.quick-item {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 12px;
+    border-radius: 14px;
+    padding: 14px 16px;
+}
+
+.action-icon {
+    display: grid;
+    width: 36px;
+    height: 36px;
+    border-radius: 12px;
+    padding: 8px 10px;
+    place-items: center;
+}
+
+.action-icon-blue {
+    background-color: rgb(219, 232, 252);
+    color: rgb(21, 93, 252);
+}
+
+.action-icon-green {
+    background-color: rgb(213, 243, 225);
+    color: rgb(0, 166, 62);
+}
+
+.action-icon-purple {
+    background-color: rgb(239, 224, 252);
+    color: rgb(152, 16, 250);
+}
+
+.action-icon-orange {
+    background-color: rgb(252, 229, 213);
+    color: rgb(245, 73, 0);
+}
+
+.main-content {
+    display: grid;
+    grid-template-rows: auto auto;
+    gap: 24px;
+    padding-left: 20px;
+    align-content: start;
+    background-color: rgb(249, 250, 251);
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+    border-radius: 16px;
+    padding: 20px 24px;
+    margin-top: 40px;
+    background-color: white;
+    border: 1px solid rgb(229, 231, 235);
+    box-shadow: 1px 1px 3px rgb(229, 231, 235);
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.header-logo {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    background-color: rgb(58, 65, 229);
+    border-radius: 12px;
+}
+
+.header-logo i {
+    color: white;
+    font-size: 18px;
+}
+
+.header-text h2 {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 28px;
+    color: oklch(0.21 0.034 264.665);
+}
+
+.header-text p {
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 18px;
+    color: oklch(0.446 0.03 256.802);
+    margin-top: 2px;
+}
+
+.status-badge {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    color: oklch(0.527 0.154 150.069);
+    background-color: rgb(240, 253, 244);
+    border-radius: 12px;
+    border: 1px solid rgb(219, 252, 231);
+    padding: 8px 14px;
+}
+
+.heaader-left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.icon-btn {
+    position: relative;
+    width: 40px;
+    height: 40px;
+    border: 1px solid rgb(229, 231, 235);
+    border-radius: 16px;
+    color: rgb(54, 65, 83);
+    display: grid;
+    place-items: center;
+    font-size: 16px;
+}
+
+.notif-badge {
+    position: absolute;
+    top: -4px;
+    left: -4px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    background-color: rgb(251, 44, 54);
+    border-radius: 50%;
+    color: white;
+    display: grid;
+    place-items: center;
+    width: 18px;
+    height: 18px;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: white;
+    border: 1px solid rgb(229, 231, 235);
+    border-radius: 12px;
+    padding: 6px 16px;
+}
+
+.profile img {
+    width: 40px;
+    height: 40px;
+    border-radius: 24px;
+    object-fit: cover;
+}
+
+.profile-info h4 {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    color: oklch(0.21 0.034 264.665);
+}
+
+.profile-info p {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    color: oklch(0.551 0.027 264.364);
+    margin-top: 6px;
+}
+
+/* Summary cards */
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.summary-card {
+    background-color: white;
+    border: 1px solid rgb(229, 231, 235);
+    box-shadow: 1px 1px 3px rgb(229, 231, 235);
+    border-radius: 16px;
+    display: grid;
+    grid-template-rows: auto auto auto;
+    gap: 10px;
+    padding: 24px;
+    text-align: right;
+}
+
+.summary-card p {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    color: oklch(0.551 0.027 264.364);
+}
+
+.summary-card h3 {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 40px;
+    color: oklch(0.21 0.034 264.665);
+}
+
+.card-change {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    justify-content: flex-start;
+    font-size: 13px;
+    font-weight: 700;
+    width: fit-content;
+}
+
+.change-up {
+    color: rgb(0, 166, 62);
+}
+
+.change-down {
+    color: rgb(231, 0, 11);
+}
+
+/* dashboard row */
+.dashboard-row {
+    display: grid;
+    grid-template-columns: 400px 1fr;
+    gap: 24px;
+    align-items: stretch;
+}
+
+.transaction-card,
+.activities-card,
+.monthly-bills {
+    background-color: white;
+    border-radius: 20px;
+    padding: 24px;
+    border: 1px solid rgb(229, 231, 235);
+    box-shadow: 1px 1px 4px rgb(229, 231, 235);
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.card-header h3 {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 28px;
+    color: oklch(0.21 0.034 264.665);
+}
+
+.view-all-trans,
+.view-all-bills {
+    font-size: 14px;
+    color: oklch(0.446 0.03 256.802);
+    font-weight: 500;
+    line-height: 20px;
+    cursor: pointer;
+}
+
+.side-cards {
+    display: grid;
+    grid-template-rows: 1fr auto;
+    gap: 24px;
+}
+
+.activities-card {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Activities Cards */
+.activities-card h3 {
+    margin-bottom: 30px;
+}
+
+.activity-item {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: start;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.activity-item-blue {
+    background-color: rgb(239, 246, 255);
+    border-radius: 10px;
+    border-left: 4px solid rgb(43, 127, 255);
+    padding: 12px 20px;
+}
+
+.activity-item-green {
+    background-color: rgb(240, 253, 244);
+    border-radius: 10px;
+    border-left: 4px solid rgb(0, 201, 80);
+    padding: 12px 20px;
+}
+
+.activity-icon {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.activity-icon-blue {
+    background-color: rgb(219, 234, 254);
+    color: rgb(21, 93, 252);
+}
+
+.activity-icon-green {
+    background-color: rgb(219, 252, 231);
+    color: rgb(0, 166, 62);
+}
+
+.activity-text h4 {
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+    color: oklch(0.21 0.034 264.665);
+    margin-bottom: 4px;
+}
+
+.activity-text p,
+.activity-time {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    color: oklch(0.446 0.03 256.802);
+    margin-bottom: 10px;
+}
+
+.activity-time {
+    color: oklch(0.551 0.027 264.364);
+}
+
+.activity-tag {
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 16px;
+}
+
+.tag-blue{
+    color: oklch(0.546 0.245 262.881);
+}
+
+.tag-green{
+    color: oklch(0.627 0.194 149.214);
+}
+
+.view-all {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    color: oklab(0.541404 -0.029844 -0.24301);
+    padding-top: 20px;
+    border-top: 1px solid rgb(243, 244, 246);
+    text-align: center;
+    display: block;
+}
+
+/* Monthly Bills */
+.bills-total {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.bills-total h2 {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 36px;
+    color: oklch(0.21 0.034 264.665);
+    margin-bottom: 4px;
+}
+
+.bills-total p {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    color: oklch(0.551 0.027 264.364);
+}
+
+.bills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.bill-item {
+    text-align: center;
+    place-items: center;
+    padding: 10px 20px;
+    border-radius: 14px;
+    background-color: rgb(249, 250, 251);
+    border: 1px solid rgb(243, 244, 246);
+}
+
+.bill-icon {
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.bill-icon-blue {
+    background-color: rgb(219, 234, 254);
+    color: rgb(21, 93, 252);
+}
+
+.bill-icon-yellow {
+    background-color: rgb(254, 249, 194);
+    color: rgb(208, 135, 0);
+}
+
+.bill-icon-green {
+    background-color: rgb(219, 252, 231);
+    color: rgb(0, 166, 62);
+}
+
+.bill-icon-red {
+    background-color: rgb(255, 226, 226);
+    color: rgb(231, 0, 11);
+}
+
+.bill-name,
+.bill-due {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    color: oklch(0.551 0.027 264.364);
+}
+
+.bill-amount {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    color: oklch(0.21 0.034 264.665);
+}
+
+.due-danger {
+    color: rgb(231, 0, 11);
+}
+
+.due-normal {
+    color: oklch(0.551 0.027 264.364);
+}
+
+.due-warning {
+    color: rgb(208, 135, 0);
+}
+
+.due-green {
+    color: rgb(0, 166, 62);
+    ;
+}
+
+/* Transaction Table */
+.transaction-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.transaction-table th {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    color: oklch(0.373 0.034 259.733);
+    text-align: right;
+    padding-bottom: 14px;
+    border-bottom: 1px solid rgb(243, 244, 246);
+}
+
+.transaction-table td {
+    padding: 14px 14px;
+    border-bottom: 1px solid rgb(249, 250, 251);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    color: oklch(0.446 0.03 256.802);
+}
+
+.amount {
+    color: oklch(0.21 0.034 264.665);
+}
+
+.amount-deposit {
+    color: oklch(0.627 0.194 149.214);
+}
+
+.status,
+.category {
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 16px;
+    border-radius: 200px;
+    padding: 6px 10px;
+    display: inline-block;
+}
+
+.status-complete,
+.cat-green {
+    background-color: rgb(219, 252, 231);
+    color: rgb(1, 102, 48);
+}
+
+.status-waiting {
+    background-color: rgb(254, 249, 194);
+    color: rgb(137, 75, 0);
+}
+
+.cat-blue {
+    background-color: rgb(219, 234, 254);
+    color: rgb(25, 60, 184);
+}
+
+.cat-red {
+    background-color: rgb(255, 237, 212);
+    color: rgb(159, 45, 0);
+}
+
+.cat-mint-green {
+    background-color: rgb(206, 250, 254);
+    color: rgb(0, 95, 120);
+}
+
+.cat-purple {
+    background-color: rgb(243, 232, 255);
+    color: rgb(110, 17, 176);
+}
+
+.transaction-name {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 10px;
+}
+
+.transaction-text {
+    text-align: right;
+}
+
+.transaction-text h4 {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    color: oklch(0.21 0.034 264.665);
+}
+
+.transaction-text p {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    color: oklch(0.551 0.027 264.364);
+}
+
+.transaction-name img {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.trans-icon {
+    display: grid;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    place-items: center;
+}
+
+.icon-blue {
+    background-color: rgb(219, 234, 254);
+    color: rgb(21, 93, 252);
+}
+
+.icon-green {
+    background-color: rgb(208, 250, 229);
+    color: rgb(0, 153, 102);
+}
+
+.icon-mint-green {
+    background-color: rgb(206, 250, 254);
+    color: rgb(0, 146, 184);
+}
+
+.icon-orange {
+    background-color: rgb(255, 237, 212);
+    color: rgb(245, 73, 0);
+}
+
+.icon-purple {
+    background-color: rgb(224, 231, 255);
+    color: rgb(79, 57, 246);
+}
+
+.icon-red {
+    background-color: rgb(255, 226, 226);
+    color: rgb(231, 0, 11);
+}
+
+/* Dashboard row 2 */
+.dashboard-row-2 {
+    display: grid;
+    grid-template-columns: 380px minmax(280px, 1fr) 320px;
+    gap: 24px;
+    align-items: start;
+}
+
+.payment-methods-card,
+.income-expense-card,
+.account-summary-card,
+.budget-overview {
+    background-color: white;
+    border-radius: 20px;
+    padding: 24px;
+    border: 1px solid rgb(229, 231, 235);
+    box-shadow: 1px 1px 4px rgb(229, 231, 235);
+}
+
+.stats-column {
+    display: grid;
+    grid-template-rows: auto auto;
+    gap: 24px;
+}
+
+/* Budget Overview */
+.budget-total {
+    margin-bottom: 24px;
+    background-color: rgb(238, 244, 255);
+    border: 1px solid rgb(219, 234, 254);
+    padding: 10px 24px;
+    border-radius: 12px;
+}
+
+.label {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    color: oklch(0.546 0.245 262.881);
+}
+
+.value {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    color: oklch(0.379 0.146 265.522);
+}
+
+.remaining {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    color: oklch(0.551 0.027 264.364);
+}
+
+.small {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 28px;
+    color: oklch(0.627 0.194 149.214);
+    margin-bottom: 10px;
+}
+
+.progress-caption {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 3px;
+}
+
+.progress-caption span {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    color: oklch(0.446 0.03 256.802);
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background-color: rgb(243, 244, 246);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    border-radius: 20px;
+}
+
+.progress-blue {
+    background-color: rgb(56, 123, 255);
+}
+
+.progress-orange {
+    background-color: rgb(255, 105, 0);
+}
+
+.progress-red {
+    background-color: rgb(251, 44, 54);
+}
+
+.progress-purple {
+    background-color: rgb(246, 51, 154);
+}
+
+.progress-green {
+    background-color: rgb(0, 201, 80);
+}
+
+.budget-card {
+    padding: 10px 24px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    background-color: rgb(252, 252, 253);
+    border: 1px solid rgb(240, 242, 244);
+}
+
+.budget-header {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.budget-icon {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+}
+
+.budget-icon-orange {
+    background-color: rgb(255, 237, 212);
+    color: rgb(245, 73, 0);
+}
+
+.budget-icon-red {
+    background-color: rgb(254, 226, 226);
+    color: rgb(231, 0, 11);
+}
+
+.budget-icon-purple {
+    background-color: rgb(252, 231, 243);
+    color: rgb(230, 0, 118);
+}
+
+.budget-icon-green {
+    background-color: rgb(220, 252, 231);
+    color: rgb(0, 166, 62);
+}
+
+.budget-card-text h4 {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    color: oklch(0.21 0.034 264.665);
+}
+
+.budget-card-text p {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    color: oklch(0.551 0.027 264.364);
+}
+
+.budget-card-amount {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    color: oklch(0.21 0.034 264.665);
+}
+
+.budget-amount-row {
+    text-align: left;
+    margin-bottom: 4px;
+}
+
+.budget-status-row {
+    text-align: left;
+    margin-bottom: 8px;
+}
+
+.budget-status {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 500;
+    border-radius: 20px;
+    padding: 2px 6px;
+    white-space: nowrap;
+}
+
+.status-normal {
+    background-color: rgb(220, 252, 231);
+    color: rgb(22, 101, 52);
+}
+
+.status-danger {
+    background-color: rgb(254, 226, 226);
+    color: rgb(153, 27, 27);
+}
+
+.status-warning {
+    background-color: rgb(254, 243, 199);
+    color: rgb(146, 64, 14);
+}
+
+/* Bar Chart */
+.chart-legend {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 16px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 18px;
+    color: rgb(100, 116, 139);
+}
+
+.legend-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 20px;
+    margin-left: 6px;
+}
+
+.dot-green {
+    background-color: rgb(24, 187, 133);
+}
+
+.dot-red {
+    background-color: rgb(239, 68, 68);
+}
+
+.bar-chart {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    align-items: end;
+    height: 150px;
+    margin-bottom: 10px;
+}
+
+.bar-group {
+    display: grid;
+    grid-template-rows: 1fr auto;
+    gap: 8px;
+    justify-items: center;
+    height: 100%;
+}
+
+.bars {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    align-items: end;
+    height: 100%;
+    width: 100%;
+}
+
+.bar {
+    width: 70%;
+    border-radius: 2px 2px 0 0;
+}
+
+.bar-red {
+    background-color: rgb(239, 68, 68);
+}
+
+.bar-green {
+    background-color: rgb(16, 185, 129);
+}
+
+.bar-label {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 18px;
+    color: rgb(100, 116, 139);
+}
+
+.bar.income {
+    background-color: rgb(64, 199, 154);
+}
+
+.bar.expense {
+    background-color: rgb(242, 105, 105);
+}
+
+.chart-labels {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    font-size: 12px;
+    text-align: center;
+}
+
+/* Account Summary */
+.account-item {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    background-color: rgb(249, 250, 251);
+    border: 1px solid rgb(243, 244, 246);
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.account-icon {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+}
+
+.account-icon-blue {
+    background-color: rgb(219, 234, 254);
+    color: rgb(21, 93, 252);
+}
+
+.account-icon-green {
+    background-color: rgb(219, 252, 231);
+    color: rgb(0, 166, 62);
+}
+
+.account-icon-purple {
+    background-color: rgb(243, 232, 255);
+    color: rgb(152, 16, 250);
+}
+
+.account-text h4 {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    color: oklch(0.21 0.034 264.665);
+}
+
+.account-text p {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    color: oklch(0.551 0.027 264.364);
+    margin-top: 2px;
+    /* white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis; */
+}
+
+.account-amount {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    color: oklch(0.21 0.034 264.665);
+}
+
+.amount-withdraw {
+    color: oklch(0.577 0.245 27.325);
+}
+
+/* Credit cards */
+.credit-card {
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 16px;
+    color: white;
+}
+
+.credit-card-visa {
+    background-color: rgb(55, 42, 172);
+}
+
+.credit-card-mastercard {
+    background-color: rgb(199, 0, 54);
+}
+
+.credit-card-paypal {
+    background-color: rgb(25, 60, 184);
+}
+
+.card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.card-top i {
+    font-size: 28px;
+}
+
+.card-chip {
+    width: 36px;
+    height: 25px;
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+    position: relative;
+}
+
+.card-chip-inner {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+    width: 20px;
+    height: 15px;
+}
+
+.card-number {
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.card-paypal-name {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.card-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card-label {
+    font-size: 11px;
+    opacity: 0.7;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.card-value {
+    font-size: 13px;
+    font-weight: 600;
+}
